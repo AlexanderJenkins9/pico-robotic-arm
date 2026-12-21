@@ -1,5 +1,6 @@
 # pico-robotic-arm
 ## 3D CAD Model
+(https://cad.onshape.com/documents/e2e14c25bdb5812c6bb5c287/w/6b9239a95ec43e427ad28c34/e/bc70d0bd2e7f9052d71d2133)
 [![6-DOF Servo Robot Arm](./robot-arm.jpg.JPG)](https://onshape.com)
 
 ## Engineering & Math Notes
